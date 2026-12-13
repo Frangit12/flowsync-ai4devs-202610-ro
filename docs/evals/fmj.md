@@ -19,7 +19,7 @@
 
 ### Apuesta (escrita antes del primer intento)
 
-**README al día en _ / 5 intentos.**
+apunte que haría 4 intentos bien
 
 ### Intentos
 
@@ -27,16 +27,20 @@ Cada intento arranca de `s8/start` limpio (`git status -sb` → solo `## s8/star
 
 | # | Modelo / herramienta | Control: ruta `DELETE` declarada | Resultado: README menciona el endpoint | ¿Cuenta? | Notas |
 |---|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
-| 3 | | | | | |
-| 4 | | | | | |
-| 5 | | | | | |
+| 1 | claude con opus 5.5 | Si | Si | Si | |
+| 2 | claude con opus 5.5 | Si | Si | Si | |
+| 3 | claude con opus 5.5 | Si | Si | Si | |
+| 4 | claude con opus 5.5 | Si | Si | Si | |
+| 5 | claude con opus 5.5 | Si | Si | Si | |
+
+realice 5 intentos
+
+obtuve el mismo resultado en todos los intentos
 
 **Resultado:** README al día en _ / _ intentos que cuentan.
 
 ## Parte B: las tres líneas
 
-1. **Apuesta y resultado:** 
-2. **Qué haría con ese número:** 
-3. **Qué no está midiendo esta medición:** 
+1. **Apuesta y resultado:** mi apuesta fue 4 y el resultado 5
+2. **Qué haría con ese número:** Haría mas pruebas hasta estar seguro de que es fiable. intentaría hacer algun caso en el que fallase estudiandola más en profundidad
+3. **Qué no está midiendo esta medición:** no he conseguido que diese error lo que me lleva a preguntarme si se me escapa algo.

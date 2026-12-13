@@ -101,3 +101,14 @@ ya he realizado los intentos en la sesion anterior asi que ahora preguntame la p
 ```
 
 **Qué salió:** copió las tres líneas tal cual en la parte B de `docs/evals/fmj.md`.
+
+## Prompt 8
+
+**Modelo:** Opus 5.5
+**Herramienta:** Claude Code
+
+```
+pon 5/5 para que este relleno todo
+```
+
+**Qué salió:** completó la línea de resultado de la parte A con 5/5.

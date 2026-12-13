@@ -37,7 +37,7 @@ realice 5 intentos
 
 obtuve el mismo resultado en todos los intentos
 
-**Resultado:** README al día en _ / _ intentos que cuentan.
+**Resultado:** README al día en 5/5 intentos que cuentan.
 
 ## Parte B: las tres líneas
 

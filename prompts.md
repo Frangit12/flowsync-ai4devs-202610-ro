@@ -112,3 +112,14 @@ pon 5/5 para que este relleno todo
 ```
 
 **Qué salió:** completó la línea de resultado de la parte A con 5/5.
+
+## Prompt 9
+
+**Modelo:** Opus 5.5
+**Herramienta:** Claude Code
+
+```
+si, finaliza la entrega haciendo fork en mi rama y el pull request.
+```
+
+**Qué salió:** empujó `evals-fmj` al fork y abrió el pull request contra `s8/start` del repositorio del curso.

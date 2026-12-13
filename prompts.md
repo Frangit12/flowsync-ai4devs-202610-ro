@@ -39,3 +39,14 @@ a partir de ahora rellena los prompts en el archivos de promtp.md segun sus inst
 ```
 
 **Qué salió:** encontró `prompts.md`, borró el ejemplo y registró los prompts lanzados hasta ahora.
+
+## Prompt 3
+
+**Modelo:** Opus 5.5
+**Herramienta:** Claude Code
+
+```
+crea el archivo docs/evals/fmj.md
+```
+
+**Qué salió:** creó la plantilla con la parte A (regla, encargo, comprobaciones, apuesta, tabla de intentos) y la parte B vacías para rellenar.
